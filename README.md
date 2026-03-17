@@ -26,9 +26,6 @@ Welcome to my central repository for all my advanced React projects! This worksp
 
 This repository holds multiple exciting projects, each crafted to solve unique challenges and deliver beautiful user interfaces:
 - `/InPro` - A feature-rich application handling advanced API data and local storage auth.
-- `/MainAll` - Containing extensive pages, detailed UI segments, and user data presentation.
-- `/MusicPlayer` - A functional, smooth audio player with real-time controls and fetching.
-- `/Auth` - Dedicated authentication flows and user role management logic.
 
 ## 🚀 How to Run Locally
 
